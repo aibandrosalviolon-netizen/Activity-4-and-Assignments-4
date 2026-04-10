@@ -1,0 +1,17 @@
+body{
+    background-image: url(solid.jpg);
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: 100%;
+}
+i{
+    align-items: center;
+    font-size: 150px;
+}
+i:hover{
+    color: lightgreen;
+    background-color: lightskyblue;
+}
+
+  
